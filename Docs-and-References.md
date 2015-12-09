@@ -2,6 +2,7 @@
 ##### AWS 
 http://boto3.readthedocs.org/en/latest/index.html
 http://docs.aws.amazon.com/AWSEC2/latest/UserGuide
+http://aws.amazon.com/documentation/cli/
 
 ##### ElasticSearch
 https://www.elastic.co/guide/en/elasticsearch/guide/current/index.html
