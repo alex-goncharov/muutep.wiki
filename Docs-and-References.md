@@ -12,8 +12,8 @@ http://docs.ansible.com/
 Various roles on github used as examples
 
 ##### es rbac
-https://www.elastic.co/blog/playing-http-tricks-nginx
-https://github.com/Asquera/elasticsearch-http-basic
+- https://www.elastic.co/blog/playing-http-tricks-nginx
+- https://github.com/Asquera/elasticsearch-http-basic
 
 ##### OAuth
 http://chairnerd.seatgeek.com/oauth-support-for-nginx-with-lua/
