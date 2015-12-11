@@ -14,7 +14,10 @@
 ##### es rbac
 - https://www.elastic.co/blog/playing-http-tricks-nginx
 - https://github.com/Asquera/elasticsearch-http-basic
+- https://github.com/openresty/lua-nginx-module
+- https://github.com/jirutka/ngx-oauth
 
 ##### OAuth
 - http://chairnerd.seatgeek.com/oauth-support-for-nginx-with-lua/
 - https://github.com/bitly/oauth2_proxy
+- 
