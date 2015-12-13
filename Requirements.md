@@ -10,3 +10,15 @@
   - awscli
   - supports only RHEL7 images
 
+##### es rbac
+
+- https://www.elastic.co/blog/playing-http-tricks-nginx
+- https://github.com/Asquera/elasticsearch-http-basic
+
+#### lua
+
+- https://openresty.org
+- https://www.nginx.com/resources/wiki/modules/lua/
+- https://github.com/openresty/lua-nginx-module
+- http://www.lua.org/pil/
+- https://luarocks.org
